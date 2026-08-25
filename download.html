@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biko</title>
+    <meta name="description" content="See the CO₂ your rides avoid. Biko tracks your bike rides and totals the emissions a car would have burned covering the same routes.">
+
+    <!-- Open Graph Protocol (OGP) meta tags for image preview -->
+    <meta property="og:title" content="Biko – Every ride is carbon you didn’t burn">
+    <meta property="og:description" content="Track a ride and see exactly how much CO₂ a car would have burned covering the same route — then watch it add up over the week, the month, the year.">
+    <meta property="og:image" content="https://zerocodeteam.github.io/biko/assets/appicon.png">
+    <meta property="og:url" content="https://zerocodeteam.github.io/biko">
+    <meta property="og:type" content="website">
+
+    <script>
+        var userAgent = window.navigator.userAgent;
+        var urlToRedirect = '';
+
+        // Detect user's platform and set the appropriate URL
+        if (/iPhone|iPad|iPod/.test(userAgent)) {
+            // TODO: replace with the App Store link once the iOS app is live.
+            urlToRedirect = 'https://zerocodeteam.github.io/biko';
+        } else if (/Android/.test(userAgent)) {
+            urlToRedirect = 'https://play.google.com/store/apps/details?id=com.zctlabs.biketracker';
+        } else {
+            // Handle other platforms or provide a fallback URL
+            urlToRedirect = 'https://zerocodeteam.github.io/biko';
+        }
+
+        // Perform the redirection
+        window.location.href = urlToRedirect;
+    </script>
+</head>
+<body>
+    <p>If you are not redirected, <a href="https://zerocodeteam.github.io/biko">click here</a>.</p>
+</body>
+</html>

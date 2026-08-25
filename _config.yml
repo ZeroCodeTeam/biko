@@ -1,0 +1,157 @@
+#page title
+page_title                                : Biko                      # Automatically populates with app name if not set and if iOS app ID is set. Otherwise enter manually.
+
+# App Info
+ios_app_id                                :                                           # Required. Enter iOS app ID to automatically populate name, price and icons (e.g. 718043190).
+
+appstore_link                             :                                           # Fill in once the iOS app is live (https://apps.apple.com/app/id...).
+playstore_link                            : https://play.google.com/store/apps/details?id=com.zctlabs.biketracker&referrer=utm_source%3Dhome_page # Enter Google Play Store URL.
+# presskit_download_link                  :                                           # Enter a link to downloadable file or (e.g. public Dropbox link to a .zip file).
+                                                                                      # Or upload your press kit file to assets and set path accordingly (e.g. "assets/your_press_kit.zip").
+
+app_icon                                  : assets/appicon.png                      # Automatically populates if not set and if iOS app ID is set.  Otherwise enter path to icon file manually.
+app_name                                  : Biko # Automatically populates if not set and if iOS app ID is set.  Otherwise enter manually.
+app_price                                 : Every ride is carbon you didn’t burn # Automatically populates if not set and if iOS app ID is set.  Otherwise enter manually.
+app_description                           : Biko turns the rides you already take into the emissions you avoided. Track a ride with GPS and see exactly how much CO₂ a car would have burned covering the same route — then watch it add up over the week, the month, the year.
+
+enable_smart_app_banner                   : false                                     # Set to true to show a smart app banner at top of page on mobile devices.
+
+
+
+# Information About Yourself
+your_name                                 : ZCT Labs
+your_link                                 : mailto:zerocodeteam@gmail.com
+your_city                                 : Novi Sad
+email_address                             : zerocodeteam@gmail.com
+facebook_username                         : #
+instagram_username                        : #
+twitter_username                          : #
+github_username                           : #
+youtube_username                          : #
+
+
+
+# Feature List                            Edit, add or remove features to be presented.
+features                                  :
+
+  - title                                 : See the Carbon You Didn’t Burn
+    description                           : Every ride shows the CO₂ a car would have produced covering the same route. One commute is a number; a year of them is a figure worth seeing.
+    fontawesome_icon_name                 : leaf
+
+  - title                                 : Watch It Add Up
+    description                           : Your savings totalled by week, month, year or all time, on a chart you can tap. The quiet proof that small rides are not small.
+    fontawesome_icon_name                 : chart-line
+
+  - title                                 : Hills Are Counted Too
+    description                           : Lifting a car up a climb costs fuel, and it is never given back on the way down. Biko adds that to the estimate, so a hilly route saves more than a flat one of the same length.
+    fontawesome_icon_name                 : mountain
+
+  - title                                 : Honest Numbers, Not Greenwash
+    description                           : The estimate uses 170 g of CO₂ per kilometre — the real-world tailpipe average of the European car fleet — not the inflated lifecycle figures that make the totals look twice as good.
+    fontawesome_icon_name                 : balance-scale
+
+  - title                                 : Always Says What It Is Comparing
+    description                           : Never a bare number. Every figure is shown as “saved vs. driving the same route”, because a kilogram of CO₂ without a counterfactual means nothing at all.
+    fontawesome_icon_name                 : info-circle
+
+  - title                                 : Show People the Difference
+    description                           : Turn a ride into a poster — route, distance and the carbon it avoided — ready to post. The most persuasive argument for cycling is somebody else’s numbers.
+    fontawesome_icon_name                 : share-alt
+
+  - title                                 : A Saving Is Only as Good as the Distance
+    description                           : One GPS fix a second, noisy points filtered out and stops detected automatically — so the kilometres behind your total are kilometres you actually rode.
+    fontawesome_icon_name                 : location-arrow
+
+  - title                                 : Never Lose a Ride
+    description                           : Your track is written to disk as you go. If the phone dies or the system closes the app, Biko hands the interrupted ride back, rebuilt exactly as it was recorded — so nothing drops out of your total.
+    fontawesome_icon_name                 : life-ring
+
+  - title                                 : Keeps Counting in Your Pocket
+    description                           : Lock the screen or switch apps and the ride keeps recording. A live notification shows how far you have got, and one tap takes you back to it.
+    fontawesome_icon_name                 : mobile-alt
+
+  - title                                 : Ride It Again as a Flyover
+    description                           : Watch your route draw itself across the map at your own pace, with speed, elevation and time playing back beside it. Scrub to any moment of the ride.
+    fontawesome_icon_name                 : play-circle
+
+  - title                                 : Charts That Answer Questions
+    description                           : Speed and elevation plotted over distance or time, with the map following your finger as you scrub — so you can see exactly where that climb hurt.
+    fontawesome_icon_name                 : chart-area
+
+  - title                                 : Your Data Never Leaves Your Phone
+    description                           : No account, no cloud, no analytics. Rides, photos and notes live in a local database on your device — counting your carbon does not mean handing over your movements.
+    fontawesome_icon_name                 : user-shield
+
+  - title                                 : Backups You Own
+    description                           : Export every ride to a single .biko file and keep it where you like — Files, iCloud Drive, Google Drive, a chat. Importing is additive, so restoring twice changes nothing.
+    fontawesome_icon_name                 : file-archive
+
+  - title                                 : Works Without Signal
+    description                           : Recording needs GPS, not the internet. Ride out of coverage and everything keeps working; only the map tiles wait for a connection.
+    fontawesome_icon_name                 : signal
+
+  - title                                 : # New Feature Title
+    description                           : # New Feature Description
+    fontawesome_icon_name                 : # Enter Font Awesome icon name (e.g. star). Find icons on fontawesome.com/icons.
+
+
+
+# Theme Settings
+topbar_color                              : "#1b4bc0"
+topbar_transparency                       : 0.0
+topbar_title_color                        : "#ffffff"
+
+cover_image                               : assets/headerimage-blue.png               # Performance Blue (#2563eb) hero gradient — the first swatch in the app’s theme picker.
+cover_overlay_color                       : "#2563eb"
+cover_overlay_transparency                : 0.0
+
+device_color                              : black                                     # Set to: blue, black, yellow, coral or white.
+
+body_background_color                     : "#f2f6fe"                                  # Performance Blue tinted toward white — the app's light surface, with the brand in it.
+
+link_color                                : "#2563eb"
+
+app_title_color                           : "#ffffff"
+app_price_color                           : "#ffffff"
+app_description_color                     : "#ffffff"
+
+feature_title_color                       : "#000000"
+feature_text_color                        : "#666666"
+
+feature_icons_foreground_color            : "#2563eb"
+feature_icons_background_color            : "#e3edfd"
+
+social_icons_foreground_color             : "#2563eb"
+social_icons_background_color             : "#e3edfd"
+
+footer_text_color                         : "#666666"
+
+
+
+
+####################################################
+### Jekyll Configuration. No need to touch this. ###
+####################################################
+
+# Set the Sass partials directory, as we're using @imports
+sass:
+  style: :compressed # You might prefer to minify using :compressed
+
+# Exclude these files from your production _site
+exclude:
+  - LICENSE
+  - README.md
+  - CNAME
+
+collections:
+  pages:
+    output: true
+    permalink: /:path/
+
+# Served from https://zerocodeteam.github.io/biko — clear baseurl (set it to "")
+# if the site moves to a custom domain with a CNAME file.
+baseurl: "/biko"
+
+# Markdown rendering
+markdown: kramdown
+theme: jekyll-theme-cayman
