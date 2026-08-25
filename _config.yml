@@ -12,7 +12,7 @@ playstore_link                            : https://play.google.com/store/apps/d
 app_icon                                  : assets/appicon.png                      # Automatically populates if not set and if iOS app ID is set.  Otherwise enter path to icon file manually.
 app_name                                  : Biko # Automatically populates if not set and if iOS app ID is set.  Otherwise enter manually.
 app_price                                 : Every ride is carbon you didn’t burn # Automatically populates if not set and if iOS app ID is set.  Otherwise enter manually.
-app_description                           : Biko turns the rides you already take into the emissions you avoided. Track a ride with GPS and see exactly how much CO₂ a car would have burned covering the same route — then watch it add up over the week, the month, the year.
+app_description                           : Biko turns the rides you already take into the emissions you avoided. Track a ride with GPS and see exactly how much CO₂ a car would have burned covering the same route.
 
 enable_smart_app_banner                   : false                                     # Set to true to show a smart app banner at top of page on mobile devices.
 
