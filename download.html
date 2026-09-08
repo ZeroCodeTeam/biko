@@ -4,11 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Biko</title>
-    <meta name="description" content="See the CO₂ your rides avoid. Biko tracks your bike rides and totals the emissions a car would have burned covering the same routes.">
+    <meta name="description" content="Biko is a GPS bike tracker that shows not only how far you ride, but how much CO₂ you save by riding instead of driving.">
 
     <!-- Open Graph Protocol (OGP) meta tags for image preview -->
-    <meta property="og:title" content="Biko – Every ride is carbon you didn’t burn">
-    <meta property="og:description" content="Track a ride and see exactly how much CO₂ a car would have burned covering the same route.">
+    <meta property="og:title" content="Biko: GPS Bike Tracker – Every ride is CO₂ you didn’t burn.">
+    <meta property="og:description" content="Biko is a GPS bike tracker that shows not only how far you ride, but how much CO₂ you save by riding instead of driving.">
     <meta property="og:image" content="https://zerocodeteam.github.io/biko/assets/appicon.png">
     <meta property="og:url" content="https://zerocodeteam.github.io/biko">
     <meta property="og:type" content="website">
@@ -18,9 +18,12 @@
         var urlToRedirect = '';
 
         // Detect user's platform and set the appropriate URL
-        if (/iPhone|iPad|iPod/.test(userAgent)) {
-            // TODO: replace with the App Store link once the iOS app is live.
-            urlToRedirect = 'https://zerocodeteam.github.io/biko';
+        // iPadOS 13+ reports a Macintosh user agent, so also check for touch support.
+        var isIOS = /iPhone|iPad|iPod/.test(userAgent) ||
+            (/Macintosh/.test(userAgent) && navigator.maxTouchPoints > 1);
+
+        if (isIOS) {
+            urlToRedirect = 'https://apps.apple.com/app/id6793435458';
         } else if (/Android/.test(userAgent)) {
             urlToRedirect = 'https://play.google.com/store/apps/details?id=com.zctlabs.biketracker';
         } else {

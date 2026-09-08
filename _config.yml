@@ -2,17 +2,17 @@
 page_title                                : Biko                      # Automatically populates with app name if not set and if iOS app ID is set. Otherwise enter manually.
 
 # App Info
-ios_app_id                                :                                           # Required. Enter iOS app ID to automatically populate name, price and icons (e.g. 718043190).
+ios_app_id                                : 6793435458                                # Required. Enter iOS app ID to automatically populate name, price and icons (e.g. 718043190).
 
-appstore_link                             :                                           # Fill in once the iOS app is live (https://apps.apple.com/app/id...).
+appstore_link                             : https://apple.co/46LpIQu # Enter Apple App Store URL.
 playstore_link                            : https://play.google.com/store/apps/details?id=com.zctlabs.biketracker&referrer=utm_source%3Dhome_page # Enter Google Play Store URL.
 # presskit_download_link                  :                                           # Enter a link to downloadable file or (e.g. public Dropbox link to a .zip file).
                                                                                       # Or upload your press kit file to assets and set path accordingly (e.g. "assets/your_press_kit.zip").
 
 app_icon                                  : assets/appicon.png                      # Automatically populates if not set and if iOS app ID is set.  Otherwise enter path to icon file manually.
-app_name                                  : Biko # Automatically populates if not set and if iOS app ID is set.  Otherwise enter manually.
-app_price                                 : Every ride is carbon you didn’t burn # Automatically populates if not set and if iOS app ID is set.  Otherwise enter manually.
-app_description                           : Biko turns the rides you already take into the emissions you avoided. Track a ride with GPS and see exactly how much CO₂ a car would have burned covering the same route.
+app_name                                  : "Biko: GPS Bike Tracker" # Automatically populates if not set and if iOS app ID is set.  Otherwise enter manually.
+app_price                                 : Every ride is CO₂ you didn’t burn. # Automatically populates if not set and if iOS app ID is set.  Otherwise enter manually.
+app_description                           : Biko is a GPS bike tracker that shows not only how far you ride, but how much CO₂ you save by riding instead of driving.
 
 enable_smart_app_banner                   : false                                     # Set to true to show a smart app banner at top of page on mobile devices.
 
@@ -97,19 +97,19 @@ features                                  :
 
 
 # Theme Settings
-topbar_color                              : "#1b4bc0"
+topbar_color                              : "#164c37"
 topbar_transparency                       : 0.0
 topbar_title_color                        : "#ffffff"
 
-cover_image                               : assets/headerimage-blue.png               # Performance Blue (#2563eb) hero gradient — the first swatch in the app’s theme picker.
-cover_overlay_color                       : "#2563eb"
+cover_image                               : assets/headerimage-green.png              # Forest green hero gradient, taken from the app icon and the app’s CO₂ card.
+cover_overlay_color                       : "#1f7a55"
 cover_overlay_transparency                : 0.0
 
 device_color                              : black                                     # Set to: blue, black, yellow, coral or white.
 
-body_background_color                     : "#f2f6fe"                                  # Performance Blue tinted toward white — the app's light surface, with the brand in it.
+body_background_color                     : "#f1f7f4"                                  # The app’s green tinted toward white — its light surface, with the brand in it.
 
-link_color                                : "#2563eb"
+link_color                                : "#1f7a55"
 
 app_title_color                           : "#ffffff"
 app_price_color                           : "#ffffff"
@@ -118,11 +118,11 @@ app_description_color                     : "#ffffff"
 feature_title_color                       : "#000000"
 feature_text_color                        : "#666666"
 
-feature_icons_foreground_color            : "#2563eb"
-feature_icons_background_color            : "#e3edfd"
+feature_icons_foreground_color            : "#1f7a55"
+feature_icons_background_color            : "#e1eeea"
 
-social_icons_foreground_color             : "#2563eb"
-social_icons_background_color             : "#e3edfd"
+social_icons_foreground_color             : "#1f7a55"
+social_icons_background_color             : "#e1eeea"
 
 footer_text_color                         : "#666666"
 

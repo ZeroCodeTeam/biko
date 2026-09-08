@@ -52,10 +52,10 @@ $drop-shadow: 	drop-shadow(0px 5px 10px rgba(#000, 0.1))
 				drop-shadow(0px 1px 1px rgba(#000, 0.2)
 				);
 
-// Dark surfaces are the same Performance Blue neutral ramp the app uses: a
-// near-black with a blue cast, rather than a grey that reads as a different
-// product from the hero above it.
-$dark-surface: #0f141f;
+// Dark surfaces are the same green neutral ramp the app uses: a near-black with
+// a green cast, rather than a grey that reads as a different product from the
+// hero above it.
+$dark-surface: #0d1613;
 
 @media (prefers-color-scheme: dark) {
     body {
